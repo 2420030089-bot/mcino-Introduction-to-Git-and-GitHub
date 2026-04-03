@@ -1,26 +1,13 @@
 #!/bin/bash
-# This script calculates simple interest given principal, annual rate of interest and time period in years.
-# Do not use this in production. Sample purpose only.
+# Script này tính lãi suất đơn giản (Simple Interest)
+# Công thức: SI = (p * t * r) / 100
 
-# Author: Upkar Lidder (IBM)
-# Addtional Authors:
-# <your Github username>
-
-# Input:
-# p, principal amount
-# t, time period in years
-# r, annual rate of interest
-
-# Output:
-# simple interest = p*t*r
-
-echo "Enter the principal:"
+echo "Nhập số tiền gốc (Principal):"
 read p
-echo "Enter rate of interest per year:"
+echo "Nhập lãi suất hàng năm (Rate of Interest):"
 read r
-echo "Enter time period in years:"
+echo "Nhập thời gian tính bằng năm (Time period):"
 read t
 
-s=$(expr $p \* $t \* $r / 100)
-echo "The simple interest is: "
-echo $s
+s=`expr $p \* $t \* $r / 100`
+echo "Lãi suất đơn giản là: $s"
